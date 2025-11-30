@@ -1,0 +1,24 @@
+# pack-refs with: peeled fully-peeled sorted 
+263646e3f0c4d6f5bbd0bb3bf9329a0ad637ad3b refs/remotes/origin/bugfix-show-images
+2ce935aadd96fff969b0f245131cfa5ab9705c49 refs/remotes/origin/bugfix-with-vendor-path-when-install-new-font
+aaf6f7aaac4badd6139743c0c341a06d34e137e5 refs/remotes/origin/clean-unused-classes
+1357dde3f949eddd7d69daafcb7a54816b4506e0 refs/remotes/origin/enhance-configs
+42dccd99233cf7d644c8343794360a4052024200 refs/remotes/origin/enhance-document-files
+579f849d0a818d50121fafd03a11a0e7a849210a refs/remotes/origin/main
+dd8740fe9873217e71c61e084c4abaf651e03f26 refs/remotes/origin/support-store-pdf-files-to-s3
+74d31c21b03a3d9fd8973032ec68b37a9481c137 refs/tags/v1.0.0
+^78416b39870b3f37376c34dd176d83ee80ded682
+963262b63476133abc296fe9f1823c37932f8afd refs/tags/v1.0.1
+^c6312a36a28e6f6d920dacca63dd9a8072b0223a
+1820432e1a938b2a889cbcf40ecea2b59f78b27d refs/tags/v1.0.2
+^1357dde3f949eddd7d69daafcb7a54816b4506e0
+6726b6413162c206146259cb56e8711a87873987 refs/tags/v1.0.3
+^46ee7ab95899e346e7f641b9f05bbb5e578eac0a
+1f5f40ec54acbcdef956781b20e7eb87d64c7411 refs/tags/v1.0.4
+^a8f37facd586ae93458d28ac822e82106fe2c60a
+205710d6a18632aff5ded9e5b3c7a0ed676b1552 refs/tags/v1.0.5
+^e6d15bd72e3e8f6824607af662da8686088e1bc5
+0478a831959f51e42fc4f7c77fecf3ecb67df65e refs/tags/v1.0.6
+^09fcc496c844d5b5fbfa49018e30ea47d5971bb4
+1ba0733717a4ff1ffa682a5b5d8d04d03c65dbfd refs/tags/v1.0.7
+^16716b86d3e63ed45b1a4b05cf3c499def7ab46c
